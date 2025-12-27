@@ -82,6 +82,10 @@ device('avm-fritz-repeater-1200', 'avm_fritzrepeater-1200', {
 
 -- GL.iNet
 
+device('gl.inet-gl-a1300', 'glinet_gl-a1300', {
+	factory_ext = '.ubi',
+})
+
 device('gl.inet-gl-ap1300', 'glinet_gl-ap1300', {
 	factory_ext = '.ubi',
 })
